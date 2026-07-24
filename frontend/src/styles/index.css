@@ -1,0 +1,11 @@
+@import "./variables.css";
+
+@import "./globals.css";
+
+@import "./typography.css";
+
+@import "./animations.css";
+
+@import "./scrollbar.css";
+
+@import "./responsive.css";

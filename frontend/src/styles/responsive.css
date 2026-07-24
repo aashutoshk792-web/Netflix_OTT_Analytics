@@ -1,0 +1,86 @@
+/* ======================================
+   Large Desktop (1536px and below)
+====================================== */
+
+@media (max-width: 1536px) {
+    .container {
+        max-width: 1440px;
+        margin-inline: auto;
+        padding-inline: var(--space-xl);
+    }
+}
+
+/* ======================================
+   Laptop (1280px and below)
+====================================== */
+
+@media (max-width: 1280px) {
+    .container {
+        max-width: 1200px;
+        padding-inline: var(--space-lg);
+    }
+
+    h1 {
+        font-size: var(--font-size-2xl);
+    }
+
+    h2 {
+        font-size: var(--font-size-xl);
+    }
+}
+
+/* ======================================
+   Tablet (1024px and below)
+====================================== */
+
+@media (max-width: 1024px) {
+    .container {
+        max-width: 960px;
+        padding-inline: var(--space-md);
+    }
+
+    .hide-tablet {
+        display: none !important;
+    }
+}
+
+/* ======================================
+   Mobile (768px and below)
+====================================== */
+
+@media (max-width: 768px) {
+    .container {
+        width: 100%;
+        padding-inline: var(--space-sm);
+    }
+
+    h1 {
+        font-size: var(--font-size-xl);
+    }
+
+    h2 {
+        font-size: var(--font-size-lg);
+    }
+
+    .hide-mobile {
+        display: none !important;
+    }
+
+    .full-width-mobile {
+        width: 100%;
+    }
+}
+
+/* ======================================
+   Small Mobile (480px and below)
+====================================== */
+
+@media (max-width: 480px) {
+    html {
+        font-size: 14px;
+    }
+
+    .container {
+        padding-inline: var(--space-xs);
+    }
+}

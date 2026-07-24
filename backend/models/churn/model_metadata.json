@@ -1,0 +1,24 @@
+{
+    "best_model": "Logistic Regression",
+    "accuracy": 0.8031,
+    "models": {
+        "Logistic Regression": {
+            "accuracy": 0.8031,
+            "precision": 0.6456,
+            "recall": 0.5749,
+            "f1_score": 0.6082
+        },
+        "Random Forest": {
+            "accuracy": 0.7903,
+            "precision": 0.6321,
+            "recall": 0.5053,
+            "f1_score": 0.5617
+        },
+        "Gradient Boosting": {
+            "accuracy": 0.7939,
+            "precision": 0.6329,
+            "recall": 0.5348,
+            "f1_score": 0.5797
+        }
+    }
+}
